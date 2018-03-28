@@ -9,6 +9,6 @@ Welcome to the bug-free-dota-stats wiki!
 
 Example:
 
-python ./scripts/shuffler.py --shuffle parsedGames.json -valSize 800 -testTo foo.json -validationTo bar.json
+python ./scripts/main.py --shuffle parsedGames.json -valSize 800 -testTo foo.json -validationTo bar.json
 
 will take 800 games, write them to "/data/bar.json" and rest of the games will write to "/data/foo.json"
